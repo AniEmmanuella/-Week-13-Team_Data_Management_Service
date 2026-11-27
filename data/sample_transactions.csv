@@ -1,0 +1,8 @@
+transaction_id,transaction_date,region,category,quantity,unit_price
+TX-1001,2026-01-05,North,Electronics,2,150.00
+TX-1002,2026-01-06,South,Books,5,12.50
+TX-1003,2026-01-07,West,Food,10,3.25
+TX-1004,2026-01-08,East,Electronics,1,220.00
+TX-1005,invalid-date,North,Books,2,8.00
+TX-1001,2026-01-09,South,Food,3,4.00
+TX-1007,2026-01-10,West,Food,0,5.00
